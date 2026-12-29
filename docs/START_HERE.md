@@ -8,7 +8,7 @@ One free, public table with a row for every U.S. county. Each row shows how much
 
 ## Why it matters
 
-Mental health conditions caused 115 of the 511 pregnancy-related deaths with a known cause in CDC's 2020 review of 38 states. That is more than one in five. State and county agencies have to decide where to add screening, referral, and treatment for pregnant and postpartum women. Today they have no open national table showing where need is high and services are thin.
+Mental health conditions caused 115 of the 511 pregnancy-related deaths with a known cause in CDC's 2020 review of 38 states. That is more than one in five. State and county agencies have to decide where to add screening, referral, and treatment for pregnant and postpartum women. Existing county reports cover part of the picture. This panel puts need beside substance use treatment, clinicians, and health centers in one open table.
 
 In your Nevada work with the Larson Institute, you mapped this by hand for 17 counties. You also found that some county data could not be obtained through a state request. This project does the same thing for all 3,144 counties, using only public files anyone can download.
 

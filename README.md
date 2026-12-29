@@ -10,7 +10,7 @@ New here? Read [docs/START_HERE.md](docs/START_HERE.md) first. Unfamiliar terms 
 
 ## Why
 
-CDC's analysis of 2020 maternal mortality review committee data from 38 states attributed 115 of the 511 pregnancy-related deaths with an identified underlying cause to mental health conditions. Agencies deciding where to add perinatal screening, referral, and treatment need county-level evidence of where need exceeds services. No open national table of this kind existed. This panel builds one from open federal sources only, scaling up the author's county mapping of Nevada's 17 counties for the Larson Institute.
+CDC's analysis of 2020 maternal mortality review committee data from 38 states attributed 115 of the 511 pregnancy-related deaths with an identified underlying cause to mental health conditions. Agencies deciding where to add perinatal screening, referral, and treatment need county-level evidence of where need exceeds services. Earlier county analyses, including the Policy Center for Maternal Mental Health's risk and resources reports, cover specialized perinatal mental health providers. This panel adds substance use treatment for pregnant and postpartum women, the broader clinical workforce, and health centers in one openly licensed table built from open federal sources only, scaling up the author's county mapping of Nevada's 17 counties for the Larson Institute.
 
 ## What is here
 

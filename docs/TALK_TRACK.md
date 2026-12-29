@@ -4,7 +4,7 @@
 
 ## 60-second version
 
-**The problem:** Mental health conditions are a leading cause of pregnancy-related death. CDC's review of 2020 deaths in 38 states attributed 115 of 511 pregnancy-related deaths with a known cause to them. Agencies deciding where to add screening and treatment for pregnant and postpartum women have had no open, county-by-county picture of where need outruns services.
+**The problem:** Mental health conditions are a leading cause of pregnancy-related death. CDC's review of 2020 deaths in 38 states attributed 115 of 511 pregnancy-related deaths with a known cause to them. Agencies deciding where to add screening and treatment for pregnant and postpartum women have had only part of the county picture: earlier reports, such as the Policy Center for Maternal Mental Health's, focus on specialized mental health providers.
 
 **What I built:** An open national panel with a row for every one of the 3,144 U.S. counties. It sets measures of need beside treatment capacity: substance use programs for pregnant and postpartum women, community health center sites, and obstetric and behavioral health clinicians. Rural and frontier counties are flagged. It uses only free federal data, and every number traces to a logged source file.
 
