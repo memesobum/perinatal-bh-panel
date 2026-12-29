@@ -2,16 +2,16 @@ cff-version: 1.2.0
 message: "If you use this panel, please cite it as below. Each release has its own DOI on Zenodo."
 type: dataset
 title: "U.S. County Perinatal Behavioral Health Need and Capacity Panel"
-version: "0.1.0"
-doi: "10.5281/zenodo.24025395"
+version: "0.1.1"
+doi: "10.5281/zenodo.24025394"
 identifiers:
   - type: doi
     value: "10.5281/zenodo.24025395"
-    description: "This version (v0.1.0)"
+    description: "Version 0.1.0"
   - type: doi
     value: "10.5281/zenodo.24025394"
     description: "All versions (concept DOI)"
-date-released: "2026-11-07"
+date-released: "2026-12-29"
 authors:
   - family-names: "Emesobum"
     given-names: "Munachimso A."

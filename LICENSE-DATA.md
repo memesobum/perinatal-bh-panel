@@ -10,3 +10,7 @@ The tables are built from U.S. federal public data (HRSA AHRF and health center 
 CDC PLACES, CDC/ATSDR SVI, USDA ERS, SAMHSA FindTreatment.gov, CMS NPPES) and the NUCC taxonomy code set.
 Those sources keep their own terms; credit them as listed in README.md. No source data are endorsed by the
 agencies that publish them.
+
+## NUCC taxonomy codes
+
+Health Care Provider Taxonomy codes listed in this release are © American Medical Association on behalf of the National Uniform Claim Committee (NUCC), used with attribution, and are not covered by the CC BY 4.0 license. Source: https://www.nucc.org
